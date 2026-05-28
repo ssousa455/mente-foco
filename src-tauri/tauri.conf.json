@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "MenteFoco",
+  "version": "1.0.0",
+  "identifier": "br.dev.mentefoco",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "pnpm dev",
+    "beforeBuildCommand": "pnpm build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Mente Foco — Controle de Estudos",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 1024,
+        "minHeight": 700,
+        "resizable": true,
+        "fullscreen": false,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["msi", "nsis"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "publisher": "Sergio - Mente Foco",
+    "category": "Productivity",
+    "shortDescription": "Sistema de controle de estudos para concursos",
+    "longDescription": "Mente Foco tira o concurseiro da inércia. Ao abrir o app, ele já mostra o que estudar agora, sem precisar decidir."
+  },
+  "plugins": {}
+}

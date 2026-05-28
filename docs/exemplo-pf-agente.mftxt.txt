@@ -1,0 +1,45 @@
+// Mente Foco - Exemplo pronto para teste
+// Importe este arquivo na tela Edital -> Importar TXT
+
+@CONCURSO: Polícia Federal - Agente (exemplo)
+@CARGO: Agente de Polícia Federal
+@DATA_PROVA: 2026-12-15
+
+## Língua Portuguesa | peso=2.0 | questoes=20
+- Compreensão e interpretação de textos
+- Concordância verbal e nominal
+- Crase e regência
+- Pontuação
+- Reescrita de frases
+
+## Direito Constitucional | peso=3.0 | questoes=25
+- Princípios fundamentais (Art. 1º a 4º)
+- Direitos e garantias fundamentais (Art. 5º)
+- Organização do Estado
+- Organização dos Poderes
+- Defesa do Estado e instituições democráticas
+
+## Direito Administrativo | peso=3.0 | questoes=20
+- Princípios da administração pública
+- Atos administrativos
+- Lei de Licitações (14.133/2021)
+- Servidores públicos
+- Improbidade administrativa
+
+## Direito Penal | peso=3.0 | questoes=20
+- Aplicação da lei penal
+- Crimes contra a administração pública
+- Lei de Drogas
+- Lei de Lavagem de Dinheiro
+
+## Informática | peso=2.0 | questoes=15
+- Conceitos de redes
+- Segurança da informação
+- Sistemas operacionais (Windows, Linux)
+- Pacote Office
+
+## Raciocínio Lógico | peso=2.0 | questoes=15
+- Proposições lógicas
+- Tabelas-verdade
+- Equivalências
+- Argumentação
